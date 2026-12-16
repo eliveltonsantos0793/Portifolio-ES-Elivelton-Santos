@@ -170,13 +170,13 @@
   const PROJECTS = [
     {
       id: "barbearia",
-      name: "Barbearia Paulista",
+      name: "Barbearia",
       category: "barbearia",
       status: "Projeto demonstrativo",
       description: "Apresentação de serviços com experiência visual moderna e contato pelo WhatsApp.",
       image: "assets/images/barbearia-paulista.png.png",
-      imageAlt: "Prévia do site da Barbearia Paulista",
-      url: "https://eliveltonsantos0793.github.io/barbeariapaulista/",
+      imageAlt: "Prévia do site da Barbearia",
+      url: "https://eliveltonsantos0793.github.io/Barbearia/",
       tags: ["HTML", "CSS", "JavaScript"],
       featured: true
     },
