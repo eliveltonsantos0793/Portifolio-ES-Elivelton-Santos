@@ -176,7 +176,7 @@
       description: "Apresentação de serviços com experiência visual moderna e contato pelo WhatsApp.",
       image: "assets/images/barbearia-paulista.png.png",
       imageAlt: "Prévia do site da Barbearia Paulista",
-      url: "https://eliveltonsantos0793.github.io/Barbearia-2/",
+      url: "https://eliveltonsantos0793.github.io/barbeariapaulista/",
       tags: ["HTML", "CSS", "JavaScript"],
       featured: true
     },
