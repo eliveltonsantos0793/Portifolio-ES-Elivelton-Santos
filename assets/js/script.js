@@ -182,7 +182,7 @@
     },
     {
       id: "painel-barbearia",
-      name: "Painel para Barbearia",
+      name: "Painel • Barbearia",
       category: "adm-barbearia",
       status: "Estudo prático",
       description: "Projeto de interface para organizar informações e apoiar a rotina de um negócio.",
@@ -193,7 +193,7 @@
     },
     {
       id: "nail-designer",
-      name: "Website Nail Designer",
+      name: "Maclicia Nail Infinity Beauty",
       category: "profissional nail designer",
       status: "Cliente real",
       description: "Página para apresentar serviços, destacar o trabalho e facilitar o contato de clientes.",
@@ -204,7 +204,7 @@
     },
     {
       id: "IPRB-Tijucas",
-      name: "Igreja Presbiteriana Renovada do Brasil — Tijucas/SC",
+      name: "IPRB Tijucas | Igreja Presbiteriana Renovada do Brasil",
       category: "Organização Religiosa",
       status: "Projeto prático",
       description: "Página para apresentar a Organização religiosa, destacar o trabalho e facilitar o contato com os fiéis.",
@@ -215,7 +215,7 @@
     },
     {
       id: "Consultor de imóveis",
-      name: "Corretor de imóveis autônomo",
+      name: "Alex Imóveis | Encontre seu próximo imóvel",
       category: "Corretor de imóveis",
       status: "Projeto prático",
       description: "Página para apresentar oportunidades de negócios, destacar o trabalho e facilitar o contato com clientes.",
