@@ -1,5 +1,10 @@
 # Changelog
 
+## 16/12/2026 — Logo da empresa parceira
+- Adicionada a logo oficial da Maclicia Nail Infinity Beauty ao lado do nome na seção Empresas parceiras.
+- Imagem carregada do site publicado da própria empresa.
+
+
 ## 16/12/2026 — Inclusão de empresa parceira
 - Incluída Maclicia Nail Infinity Beauty na seção Empresas parceiras, com link para o site publicado no GitHub Pages.
 
