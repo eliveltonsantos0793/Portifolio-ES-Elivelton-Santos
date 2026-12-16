@@ -1,5 +1,9 @@
 # Changelog
 
+## 16/12/2026 — Inclusão de empresa parceira
+- Incluída Maclicia Nail Infinity Beauty na seção Empresas parceiras, com link para o site publicado no GitHub Pages.
+
+
 Este arquivo registra mudanças relevantes do portfólio. Não pretende substituir o histórico detalhado de commits e Pull Requests.
 
 ## 2026-11-23 — Consolidação retrospectiva do histórico
